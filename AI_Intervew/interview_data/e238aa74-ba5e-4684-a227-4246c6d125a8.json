@@ -1,0 +1,41 @@
+{
+  "id": "e238aa74-ba5e-4684-a227-4246c6d125a8",
+  "created_at": "2026-01-29T12:56:09.983868",
+  "finished_at": null,
+  "status": "in_progress",
+  "role": "software engineer",
+  "candidate_name": null,
+  "current_question_index": 4,
+  "total_questions": 5,
+  "qa": [
+    {
+      "index": 1,
+      "question": "Tell me about yourself.",
+      "question_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\avatar\\e238aa74-ba5e-4684-a227-4246c6d125a8_q1.mp3",
+      "answer_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\answers\\e238aa74-ba5e-4684-a227-4246c6d125a8_a1.webm",
+      "answer_transcript": "You are awesome. Open context okay we have more than 10 places Php or low You can be sure what citizens"
+    },
+    {
+      "index": 2,
+      "question": "Why are you interested in this position?",
+      "question_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\avatar\\e238aa74-ba5e-4684-a227-4246c6d125a8_q2.mp3",
+      "answer_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\answers\\e238aa74-ba5e-4684-a227-4246c6d125a8_a2.webm",
+      "answer_transcript": ""
+    },
+    {
+      "index": 3,
+      "question": "Describe a challenging problem you solved recently.",
+      "question_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\avatar\\e238aa74-ba5e-4684-a227-4246c6d125a8_q3.mp3",
+      "answer_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\answers\\e238aa74-ba5e-4684-a227-4246c6d125a8_a3.webm",
+      "answer_transcript": ""
+    },
+    {
+      "index": 4,
+      "question": "Tell me about a time you worked in a team.",
+      "question_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\avatar\\e238aa74-ba5e-4684-a227-4246c6d125a8_q4.mp3",
+      "answer_audio_path": null,
+      "answer_transcript": null
+    }
+  ],
+  "end_reason": null
+}

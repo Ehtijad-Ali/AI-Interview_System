@@ -1,0 +1,48 @@
+{
+  "id": "416adaff-647d-4366-94a5-a73332990c72",
+  "created_at": "2026-01-29T14:26:51.582814",
+  "finished_at": null,
+  "status": "in_progress",
+  "role": "software engineer",
+  "candidate_name": null,
+  "current_question_index": 5,
+  "total_questions": 5,
+  "qa": [
+    {
+      "index": 1,
+      "question": "Tell me about yourself.",
+      "question_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\avatar\\416adaff-647d-4366-94a5-a73332990c72_q1.mp3",
+      "answer_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\answers\\416adaff-647d-4366-94a5-a73332990c72_a1.webm",
+      "answer_transcript": "Yeah, helloUE Sign up and sign up. Please analyze the results! Now i should gather voice 292 select boxes Final recognize Zero Terra Comment querys seems to be"
+    },
+    {
+      "index": 2,
+      "question": "Why are you interested in this position?",
+      "question_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\avatar\\416adaff-647d-4366-94a5-a73332990c72_q2.mp3",
+      "answer_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\answers\\416adaff-647d-4366-94a5-a73332990c72_a2.webm",
+      "answer_transcript": "because I… Ten of the speeches I have had from English Are you experiencing building machines I will have third-finctions and more for better Is it? Ok… You want me to pay as much money… I am unquinably paid I'm human I don't want to spend time with you"
+    },
+    {
+      "index": 3,
+      "question": "Describe a challenging problem you solved recently.",
+      "question_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\avatar\\416adaff-647d-4366-94a5-a73332990c72_q3.mp3",
+      "answer_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\answers\\416adaff-647d-4366-94a5-a73332990c72_a3.webm",
+      "answer_transcript": "There is currently a mine made to more even deaths of people living far within that chance severe"
+    },
+    {
+      "index": 4,
+      "question": "Tell me about a time you worked in a team.",
+      "question_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\avatar\\416adaff-647d-4366-94a5-a73332990c72_q4.mp3",
+      "answer_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\answers\\416adaff-647d-4366-94a5-a73332990c72_a4.webm",
+      "answer_transcript": "and to move it all up. Once my deathiocing was a deliciousness. Name work that did."
+    },
+    {
+      "index": 5,
+      "question": "What are your strengths and areas for improvement?",
+      "question_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\avatar\\416adaff-647d-4366-94a5-a73332990c72_q5.mp3",
+      "answer_audio_path": null,
+      "answer_transcript": null
+    }
+  ],
+  "end_reason": null
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Interview System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-root">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-mark">AI</div>
+        <div class="brand-text">
+          <span class="brand-title">AI Interview</span>
+          <span class="brand-subtitle">Automated Video Interview Platform</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <!-- Landing Screen -->
+      <section id="landingScreen" class="screen landing-screen">
+        <div class="landing-content">
+          <div class="landing-text">
+            <h1>Start Your AI-Powered Interview</h1>
+            <p>
+              This interview will use your webcam and microphone. The AI interviewer
+              will ask questions out loud and record your spoken answers.
+            </p>
+            <button id="startInterviewBtn" class="btn primary-btn">
+              Start AI Interview
+            </button>
+            <p id="permissionMessage" class="helper-text"></p>
+          </div>
+          <div class="landing-panel">
+            <div class="landing-card">
+              <h2>What to expect</h2>
+              <ul>
+                <li>Grant access to your camera and microphone.</li>
+                <li>Listen to each AI question from the talking avatar.</li>
+                <li>Speak your answer; the system records audio only.</li>
+                <li>All audio and transcripts are securely saved on the server.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interview Screen -->
+      <section id="interviewScreen" class="screen interview-screen hidden">
+        <div class="interview-layout">
+          <!-- Left column: Candidate video -->
+          <div class="interview-column">
+            <div class="panel video-panel">
+              <div class="panel-header">
+                <h2>Your Video</h2>
+              </div>
+              <div class="video-wrapper">
+                <video id="userVideo" autoplay muted playsinline></video>
+                <div id="recordingIndicator" class="recording-indicator hidden">
+                  <span class="dot"></span>
+                  <span>Recording answer</span>
+                </div>
+              </div>
+              <div id="answerStatus" class="status-pill">
+                Preparing your interview…
+              </div>
+            </div>
+          </div>
+
+          <!-- Right column: AI avatar, question, controls -->
+          <div class="interview-column">
+            <div class="panel avatar-panel">
+              <div class="panel-header">
+                <h2>AI Interviewer</h2>
+              </div>
+              <div id="avatarWrapper" class="avatar-wrapper">
+                <div class="avatar-placeholder">
+                  <span>AI</span>
+                </div>
+                <div id="aiSpeechStatus" class="ai-speech-status">
+                  Waiting for AI to start…
+                </div>
+                <audio id="avatarAudio"></audio>
+              </div>
+            </div>
+
+            <div class="panel question-panel">
+              <div class="panel-header question-header">
+                <h2>Current Question</h2>
+                <div class="question-meta">
+                  <span id="questionCounter" class="question-counter">
+                    Question 1 of 5
+                  </span>
+                  <span id="questionTimer" class="question-timer">
+                    00:00
+                  </span>
+                </div>
+              </div>
+              <div class="progress-bar">
+                <div id="progressFill" class="progress-fill"></div>
+              </div>
+              <div class="question-body">
+                <p id="currentQuestionText">
+                  Loading first question…
+                </p>
+              </div>
+            </div>
+
+            <div class="controls-row">
+              <button id="finishAnswerBtn" class="btn primary-btn" disabled>
+                Finish Answer
+              </button>
+              <button id="endInterviewBtn" class="btn secondary-btn">
+                End Interview
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rejection / completion banner -->
+        <div id="rejectionBanner" class="banner banner-rejection hidden">
+          <h3 id="rejectionTitle">Interview Ended</h3>
+          <p id="rejectionReason">
+            The AI interviewer has ended this session.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Global error banner -->
+    <div id="errorBanner" class="banner banner-error hidden">
+      <span id="errorText"></span>
+      <button id="retryButton" class="btn link-btn hidden">Retry</button>
+    </div>
+
+    <footer class="app-footer">
+      <span>&copy; <span id="year"></span> AI Interview System</span>
+      <span class="footer-note">
+        Ensure a quiet environment and stable internet connection.
+      </span>
+    </footer>
+  </div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

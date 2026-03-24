@@ -1,0 +1,28 @@
+{
+  "id": "0d49c92a-aaf1-47dd-bcbd-99e532e650c3",
+  "created_at": "2026-01-29T15:12:11.847202",
+  "finished_at": "2026-01-29T15:12:54.702674",
+  "status": "rejected",
+  "role": "software engineer",
+  "candidate_name": null,
+  "current_question_index": 2,
+  "total_questions": 5,
+  "qa": [
+    {
+      "index": 1,
+      "question": "Tell me about yourself.",
+      "question_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\avatar\\0d49c92a-aaf1-47dd-bcbd-99e532e650c3_q1.mp3",
+      "answer_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\answers\\0d49c92a-aaf1-47dd-bcbd-99e532e650c3_a1.webm",
+      "answer_transcript": "뒤시가"
+    },
+    {
+      "index": 2,
+      "question": "Why are you interested in this position?",
+      "question_audio_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\avatar\\0d49c92a-aaf1-47dd-bcbd-99e532e650c3_q2.mp3",
+      "answer_audio_path": null,
+      "answer_transcript": null
+    }
+  ],
+  "end_reason": "User left the interview tab",
+  "full_video_path": "C:\\Users\\COSMO\\OneDrive\\Desktop\\AI_Intervew\\media\\full_videos\\0d49c92a-aaf1-47dd-bcbd-99e532e650c3_full.webm"
+}
